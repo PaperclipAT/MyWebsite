@@ -5,7 +5,7 @@ PaperclipAT's minimal static website and DOS Discord Bot legal pages. This repos
 ## Cloudflare Pages
 
 - Project name: `paperclipat` (subject to availability)
-- Repository: `stardustaudacity22/MyWebsite`
+- Repository: `PaperclipAT/MyWebsite`
 - Production branch: `main`
 - Framework preset: None
 - Build command: `exit 0`
